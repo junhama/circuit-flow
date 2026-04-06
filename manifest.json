@@ -1,0 +1,18 @@
+{
+  "name": "Circuit Flow",
+  "short_name": "CircuitFlow",
+  "description": "モジュールを繋げて信号を導くパズルゲーム",
+  "version": "1.0.0",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#1a1a2e",
+  "theme_color": "#1a1a2e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}
